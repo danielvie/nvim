@@ -166,6 +166,7 @@ local mappings = {
     { "<leader><space>", pick("files"), desc = "FZF: Find Files (Root Dir)" },
     -- find
     { "<leader>fb", "<cmd>FzfLua buffers sort_mru=true sort_lastused=true<cr>", desc = "FZF: Buffers" },
+    { "<leader>fc", pick("files", { cwd = vim.fn.stdpath("config") }), desc = "FZF: Find Config File" },
     { "<localleader>fc", pick("files", { cwd = vim.fn.stdpath("config") }), desc = "FZF: Find Config File" },
     { "<leader>ff", pick("files"), desc = "FZF: Find Files (Root Dir)" },
     { "<a-p>", pick("files"), desc = "FZF: Find Files (Root Dir)" },
