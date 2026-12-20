@@ -7,7 +7,6 @@ map("n", "<A-t>", "ggVG", { desc = "Select all" })
 map("x", "p", '"_dP', { desc = "Paste without replacing the register" })
 
 -- Q remains the macro shortcut, not Neovim 0.13's default cursor toggle.
-map("n", "Q", "@q")
 map("n", "W", "@w")
 map("n", "E", "@e")
 map("o", "L", "$")
